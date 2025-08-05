@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Akshaya Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #eef6ff;
+    }
+
+    header {
+      background-color: #1a1a1a;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      color: cyan;
+      margin: 0;
+    }
+
+    .nav label {
+      background-color: #444;
+      color: white;
+      padding: 10px 15px;
+      margin-left: 10px;
+      cursor: pointer;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    .nav label:hover {
+      background-color: #666;
+    }
+
+    input[type="radio"] {
+      display: none;
+    }
+
+    .section {
+      display: none;
+      padding: 30px;
+      background-color: white;
+      margin: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    #home:checked ~ #homeSection,
+    #about:checked ~ #aboutSection,
+    #projects:checked ~ #projectsSection,
+    #skills:checked ~ #skillsSection,
+    #contact:checked ~ #contactSection {
+      display: block;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+    }
+
+    th {
+      background-color: #f0f0f0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Buttons -->
+  <input type="radio" name="section" id="home" checked>
+  <input type="radio" name="section" id="about">
+  <input type="radio" name="section" id="projects">
+  <input type="radio" name="section" id="skills">
+  <input type="radio" name="section" id="contact">
+
+  <header>
+    <h1>Akshaya</h1>
+    <div class="nav">
+      <label for="home">Home</label>
+      <label for="about">About Me</label>
+      <label for="projects">Projects</label>
+      <label for="skills">Skills</label>
+      <label for="contact">Contact</label>
+    </div>
+  </header>
+
+  <!-- Sections with real content -->
+  <div id="homeSection" class="section">
+    <h2>Welcome to My Portfolio</h2>
+    <p>Hello! I'm <strong>Akshaya</strong>, a passionate Computer Science student with a deep interest in web development. I enjoy turning ideas into functional, user-friendly digital solutions. Explore my portfolio to know more about me and my work!</p>
+  </div>
+
+  <div id="aboutSection" class="section">
+    <h2>About Me</h2>
+    <p>I am currently pursuing a <strong>B.Tech in Computer Science and Engineering</strong>. I love building responsive websites and learning about full-stack development. I also spend time solving problems on coding platforms to improve my logic and algorithms.</p>
+    <p>I'm hardworking, curious, and always open to learning new technologies. I believe in building real-world applications that create value and solve real problems.</p>
+  </div>
+
+  <div id="projectsSection" class="section">
+    <h2>My Projects</h2>
+    <ul>
+      <li><strong>Portfolio Website:</strong> You're looking at it! Built using only HTML and CSS — no JavaScript. Shows my skills and journey.</li>
+      <li><strong>ToDo List App:</strong> A simple app to manage tasks. Features add, delete, and mark as done. Built with HTML, CSS, JavaScript.</li>
+      <li><strong>Weather App:</strong> Takes a city name and shows current weather using OpenWeatherMap API. Built using JavaScript and API integration.</li>
+      <li><strong>Student Result System:</strong> A backend PHP and MySQL-based system to store and display student results securely.</li>
+    </ul>
+  </div>
+
+  <div id="skillsSection" class="section">
+    <h2>My Skills</h2>
+    <table>
+      <tr>
+        <th>Frontend</th>
+        <th>Backend</th>
+        <th>Programming Languages</th>
+        <th>Tools</th>
+      </tr>
+      <tr>
+        <td>HTML, CSS, JavaScript</td>
+        <td>Node.js (Basics), PHP (Basics)</td>
+        <td>Python, Java, C</td>
+        <td>Git, GitHub, VS Code</td>
+      </tr>
+    </table>
+  </div>
+
+  <div id="contactSection" class="section">
+    <h2>Contact Me</h2>
+    <p><strong>Email:</strong> akshayathatikayala@example.com</p>
+    <p><strong>Phone:</strong> +91-9121543524</p>
+    <p><strong>Location:</strong> India</p>
+    <p><strong>LinkedIn:</strong> <a href="#">linkedin.com/in/akshaya</a></p>
+    <p><strong>GitHub:</strong> <a href="#">github.com/akshaya9121</a></p>
+  </div>
+
+</body>
+</html>
